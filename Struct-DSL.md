@@ -48,6 +48,6 @@ Struct file contains three sections: relations, items, enums. This script allows
 
 Consider each segment more detail 
 
-* [Item](item_dsl_desctiption)
+* [Item](Item)
 * Relation
 * Enum
