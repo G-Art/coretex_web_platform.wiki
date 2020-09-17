@@ -9,7 +9,7 @@ This is the platform for developing web applications that allow you to focus on 
 * [Modules](Modules)
       - [Web module](Web-Module)
 * [Struct DSL](Struct-DSL)
-      - [Item](item_dsl_desctiption)
+      - [Item](Item)
       - Relation
       - Enum
 
