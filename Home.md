@@ -7,7 +7,7 @@ This is the platform for developing web applications that allow you to focus on 
       - [Build](Build) 
       - [Start](Start)  
 * [Modules](Modules)
-      - [Web module](WebModule)
+      - [Web module](Web-Module)
 * [struct DSL](StructDSL)
       - [Item](item_dsl_desctiption)
       - Relation
