@@ -12,7 +12,7 @@ Parameter         |       values       |   description
 ***abstract***    | *true* or *false*  | (Optional) By default "false" affect only java class and make item abstract if it's required.
 
 Example:
-`
+```
        Example {
             description = "Example item"
             attributes {
@@ -30,7 +30,7 @@ Example:
                 }
             }
         }
-`
+```
 
 Result:
 
