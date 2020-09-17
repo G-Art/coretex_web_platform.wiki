@@ -2,8 +2,7 @@
 
 This is the platform for developing web applications that allow you to focus on functionality and spend less time for creating entities and tables in DB, thanks to code generation and embedded orm. 
 
-* Getting Start 
-      - [Installation](Installation)
+* [Installation](Installation)
       - [Build](Build) 
       - [Start](Start)  
 * [Modules](Modules)
