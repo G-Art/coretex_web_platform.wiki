@@ -3,7 +3,7 @@
 This is the platform for developing web applications that allow you to focus on functionality and spend less time for creating entities and tables in DB, thanks to code generation and embedded orm. 
 
 * Getting Start 
-      - [Installation](https://bitbucket.org/coretexplatformcore/coretex-web-platform/wiki/Installation)
+      - [Installation](https://github.com/G-Art/coretex_web_platform/wiki/Installation)
       - [Build](https://bitbucket.org/coretexplatformcore/coretex-web-platform/wiki/Build) 
       - [Start](https://bitbucket.org/coretexplatformcore/coretex-web-platform/wiki/Start)  
 * [Modules](https://bitbucket.org/coretexplatformcore/coretex-web-platform/wiki/Modules)
