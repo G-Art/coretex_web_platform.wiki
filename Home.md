@@ -8,7 +8,7 @@ This is the platform for developing web applications that allow you to focus on 
       - [Start](Start)  
 * [Modules](Modules)
       - [Web module](Web-Module)
-* [struct DSL](StructDSL)
+* [Struct DSL](Struct-DSL)
       - [Item](item_dsl_desctiption)
       - Relation
       - Enum
