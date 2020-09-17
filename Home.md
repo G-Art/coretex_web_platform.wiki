@@ -3,13 +3,13 @@
 This is the platform for developing web applications that allow you to focus on functionality and spend less time for creating entities and tables in DB, thanks to code generation and embedded orm. 
 
 * Getting Start 
-      - [Installation](https://github.com/G-Art/coretex_web_platform/wiki/Installation)
-      - [Build](https://bitbucket.org/coretexplatformcore/coretex-web-platform/wiki/Build) 
-      - [Start](https://bitbucket.org/coretexplatformcore/coretex-web-platform/wiki/Start)  
-* [Modules](https://bitbucket.org/coretexplatformcore/coretex-web-platform/wiki/Modules)
-      - [Web module](https://bitbucket.org/coretexplatformcore/coretex-web-platform/wiki/WebModule)
-* [struct DSL](https://bitbucket.org/coretexplatformcore/coretex-web-platform/wiki/StructDSL)
-      - [Item](https://bitbucket.org/coretexplatformcore/coretex-web-platform/wiki/item_dsl_desctiption)
+      - [Installation](Installation)
+      - [Build](Build) 
+      - [Start](Start)  
+* [Modules](Modules)
+      - [Web module](WebModule)
+* [struct DSL](StructDSL)
+      - [Item](item_dsl_desctiption)
       - Relation
       - Enum
 
