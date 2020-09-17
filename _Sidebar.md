@@ -1,4 +1,4 @@
-[Home]()
+[Home](/)
 * [Installation](wiki/Installation)
 * [Build]() 
 * [Start]()
