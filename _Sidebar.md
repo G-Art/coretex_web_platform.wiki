@@ -1,3 +1,2 @@
 >[Home]()
-> * [Installation]()
-  * [Build]() 
+> * [Installation]() * [Build]() 
