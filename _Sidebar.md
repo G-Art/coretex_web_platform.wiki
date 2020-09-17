@@ -1,5 +1,5 @@
 [Home]()
-* [Installation](/Installation)
+* [Installation](wiki/Installation)
 * [Build]() 
 * [Start]()
 
