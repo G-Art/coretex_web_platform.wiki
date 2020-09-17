@@ -5,3 +5,5 @@
 
 [Modules](Module)
 * [Web module](Web-Module)
+
+[Struct DSL](Struct-DSL)
