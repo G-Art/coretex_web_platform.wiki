@@ -30,7 +30,7 @@ Example:
                 }
             }
         }
-```
+`
 
 Result:
 
@@ -93,4 +93,4 @@ public abstract class ExampleExtendItem extends ExampleItem {
     }
 
 }
-`
+```
