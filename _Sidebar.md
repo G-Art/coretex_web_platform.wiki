@@ -3,7 +3,7 @@
 * [Build](Build) 
 * [Start](Start)
 
-[Modules](Module)
+[Modules](Modules)
 * [Web module](Web-Module)
 
 [Struct DSL](Struct-DSL)
