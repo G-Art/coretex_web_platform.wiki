@@ -49,5 +49,5 @@ Struct file contains three sections: relations, items, enums. This script allows
 Consider each segment more detail 
 
 * [Item](Item)
-* Relation
+* [Relation](Relation)
 * Enum
