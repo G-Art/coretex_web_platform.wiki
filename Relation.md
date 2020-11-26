@@ -1,4 +1,6 @@
-Relations
+# Relation segment
+
+## Relations
 
 There are two ways to create a relation between items:
 1) One direction, is just create a field with a type of another item example: (**firstExampleOneDirection**(FirstExample))
@@ -13,22 +15,22 @@ There are two ways to create a relation between items:
         relations {
 
             OneToOneBidirectionalRelation(source: FirstExample, target: SecondExample){
-                source(firstExample) {
+                source(secondExample) {
                     description = "FirstExample"
                     associated = true
                 }
-                target(secondExample) {
+                target(firstExample) {
                     description = "SecondExample"
                     associated = true
                 }
             } 
 
             OneToManyBidirectionalRelation(source: FirstExample, target: SecondExample){
-                source(firstExampleOne) {
+                source(secondExampleOne) {
                     description = "FirstExample"
                     associated = true
                 }
-                target(secondExampleMany) {
+                target(firstExampleMany) {
                     description = "SecondExample"
                     associated = true
                     containerType = Set
@@ -36,22 +38,22 @@ There are two ways to create a relation between items:
             }
 
             ManyToOneBidirectionalRelation(source: FirstExample, target: SecondExample){
-                source(firstExampleMany) {
+                source(secondExampleMany) {
                     description = "FirstExample"
                     containerType = Set
                 }
-                target(secondExampleOne) {
+                target(firstExampleOne) {
                     description = "SecondExample"
                     associated = true
                 
                 }
             }
-            ManyToOneBidirectionalRelation(source: FirstExample, target: SecondExample){
-                source(mtmFirstExampleMany) {
+            ManyToManyBidirectionalRelation(source: FirstExample, target: SecondExample){
+                source(mtmSecondExampleMany) {
                     description = "FirstExample"
                     containerType = Set
                 }
-                target(mtmSecondExampleMany) {
+                target(mtmFirstExampleMany) {
                     description = "SecondExample"
                     associated = true
                     containerType = Set
@@ -73,3 +75,31 @@ There are two ways to create a relation between items:
         }
     }
 ```
+## Details
+
+Declaration for new relation contains the next parts: 
+ * Relation name example: (**ManyToManyBidirectionalRelation**) 
+ * Source and tasget type declaration example: (**source**: _FirstExample_, **target**: _SecondExample_). Attributes **source** and **target** is mandatory
+ * Declaration **source**(_mtmSecondExampleMany_) in relation body meens that for source type (_FirstExample_) will be created field with name _mtmSecondExampleMany_ and type defined to target.
+ * Optional attributes for source and target declaration is **"containerType"**, **"associated"**.
+
+Parameter          |       values       |   description
+-------------------|--------------------|--------------------------
+***containerType***| *Set* or *List*    | (Optional) Used for many items relation and specify that collection type will use for this field   
+***associated***   | *true* or *false*  | (Optional) All items related to this field will be removed once remove owner  
+
+
+```
+ManyToManyBidirectionalRelation(source: FirstExample, target: SecondExample){
+     source(mtmSecondExampleMany) {
+         description = "FirstExample"
+         containerType = Set
+     }
+     target(mtmFirstExampleMany) {
+         description = "SecondExample"
+         associated = true
+         containerType = List
+     }
+}
+```
+
