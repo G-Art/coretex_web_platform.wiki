@@ -10,6 +10,7 @@ Parameter         |       values       |   description
 ***extend***      |(Declared item name)| (Optional) Using to extend existing type same as java **extends**. By default extends **Generic** item declared in core module
 ***table***       | *true* or *false*  | (Optional) By default "true" if true type will get dedicated table, if "false" all specified fields will store in closest parent item with dedicated table.
 ***abstract***    | *true* or *false*  | (Optional) By default "false" affect only java class and make item abstract if it's required.
+***enhance***     | module name        | (Optional) Used to add additional attributes to already exist Item example: (enhance: 'core') just need to define module name that declares desired item. 
 
 Example:
 ```
@@ -27,6 +28,14 @@ Example:
             attributes {
                 exampleFieldNew(String) {
                     description = "Example field new"
+                }
+            }
+        }
+
+        Example(enhance: 'example') {
+            attributes {
+                additionalExampleField(String) {
+                    description = "Example field"
                 }
             }
         }
