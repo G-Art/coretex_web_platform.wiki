@@ -9,3 +9,4 @@
 [Struct DSL](Struct-DSL)
 * [Item](Item)
 * [Relation](Relation)
+* [Enum](Enum)
