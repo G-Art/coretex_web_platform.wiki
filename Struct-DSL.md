@@ -50,4 +50,4 @@ Consider each segment more detail
 
 * [Item](Item)
 * [Relation](Relation)
-* Enum
+* [Enum](Enum)
