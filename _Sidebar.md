@@ -4,6 +4,7 @@
 * [Start](Start)
 
 [Modules](Modules)
+* [Module generation](Module-Generation)
 * [Web module](Web-Module)
 
 [Struct DSL](Struct-DSL)
