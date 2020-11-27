@@ -10,7 +10,7 @@ This is the platform for developing web applications that allow you to focus on 
 * [Struct DSL](Struct-DSL)
       - [Item](Item)
       - [Relation](Relation)
-      - Enum
+      - [Enum](Enum)
 
 
 ## Features
