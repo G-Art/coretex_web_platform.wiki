@@ -47,4 +47,4 @@ Full command example: ```./gradlew moduleGen -Parchetype=web_module -PprojectPat
 
 ### All available modules info
 
-If execute the following command './gradlew moduleGen  --no-daemon -DallArchetypes' you will get JSON formated description list of modules 
+If execute the following command ```./gradlew moduleGen  --no-daemon -DallArchetypes``` you will get JSON formated description list of modules 
