@@ -44,3 +44,7 @@ _**Note**: make sure that the newly defined context path hasn't conflict with al
  * **webContextPath** => Context path for separate context deployment
 
 Full command example: ```./gradlew moduleGen -Parchetype=web_module -PprojectPath=/modules/example -PprojectName=exampleProject -PmoduleName=exampleModule -PpackagePath=com/example/project -PwebContextPath=example```
+
+### All available modules info
+
+If execute the following command './gradlew moduleGen  --no-daemon -DallArchetypes' you will get JSON formated description list of modules 
