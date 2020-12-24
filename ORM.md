@@ -11,7 +11,42 @@ ActiveOrm based on several components:
 4) Query transformator;
 
 ActiveORM load persistence metadata from dedicated tables in DB to memory in the system initialization stage.
-Metha data used for query transformation, field restriction validation, building an automatic query for explicit CRUD actions, 
+Metadata used for query transformation, field restriction validation, building an automatic query for explicit CRUD actions, 
 extracting and mapping result set data. 
 
 Storing metadata to DB allowed to avoid using reflection for query transformation and result set data extraction it allowed reach good performance for CRUD operation.
+
+### _Short CRUD operations example:_ 
+```
+public class ExampleClass{
+
+@Resource
+private ItemService itemService;
+
+@Resource
+private SearchService searchService;
+
+public void createExample() {
+    ExampleItem exampleItem = itemService.create(ExampleItem.class, UUID.fromString("00000000-0000-0000-0000-000000000000"));
+    exampleItem.setExampleFiels("Example data");
+    itemService.save(exampleItem);
+}
+
+public void searchExample() {
+    ExampleItem exampleItem = searchService.search("SELECT * FROM Example as e WHERE e.uuid = :uuid", Map.of("uuid", UUID.fromString("00000000-0000-0000-0000-000000000000")))
+}
+
+public void updateExample() {
+    ExampleItem exampleItem = searchService.search("SELECT * FROM Example as e WHERE e.uuid = :uuid", Map.of("uuid", UUID.fromString("00000000-0000-0000-0000-000000000000")))
+    exampleItem.setExampleFiels("Example data new");
+    itemService.save(exampleItem);
+}
+
+public void deleteExample() {
+    ExampleItem exampleItem = searchService.search("SELECT * FROM Example as e WHERE e.uuid = :uuid", Map.of("uuid", "00000000-0000-0000-0000-000000000000"))
+    itemService.delete(exampleItem);
+}
+
+}
+
+```
