@@ -103,3 +103,18 @@ public abstract class ExampleExtendItem extends ExampleItem {
 
 }
 ```
+
+## Item attribute declaration ##
+
+Declaration item attribute must be inside **attributes** block.
+
+Example:
+
+```
+attributes {
+    exampleField(String) {
+       description = "Example field"
+    }
+}
+```
+
