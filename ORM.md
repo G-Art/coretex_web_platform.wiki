@@ -8,7 +8,7 @@ ActiveOrm based on several components:
 1) [MetaContext, ItemContext](ORM-Contexts)
 2) [Cache](Cache)
 3) [CRUD opperation services](CRUD-opperation-services)
-4) Query transformator
+4) [Query transformator](Query-transformator)
 
 ActiveORM load persistence metadata from dedicated tables in DB to memory in the system initialization stage.
 Metadata used for query transformation, field restriction validation, building an automatic query for explicit CRUD actions, 
