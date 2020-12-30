@@ -16,7 +16,7 @@ extracting and mapping result set data.
 
 Storing metadata to DB allowed to avoid using reflection for query transformation and result set data extraction it allowed reach good performance for CRUD operation.
 
-### _Short CRUD operations example:_ 
+_**Short CRUD operations example:**_
 ```
 public class ExampleClass{
 
@@ -50,3 +50,18 @@ public void deleteExample() {
 }
 
 ```
+
+### Query
+
+To retrieve some data from DB you may use a regular SQL syntax query.
+The query will be parsed and transformed if you use item name instead of table name.
+**example:**
+```
+"SELECT * FROM " + ExampleItem.ITEM_TYPE + " as e"
+```
+
+If you use item type instead of table name this query will be automatically transformed and table name will be adjusted additionally will be added or adjusted "WHERE" where will be added "metaType" field to separate required type and solve inheritance collision for one table storing types.
+
+For queries where used inherited types that have dedicated tables will be added union blocks automatically.
+
+
