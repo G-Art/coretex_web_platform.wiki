@@ -5,10 +5,10 @@ AcriveORM based on modified active record design pattern.
 The main difference is each record object (Item) can't perform CRUD operation for themself and used for this porpuses service layer and acts as a container for data with lazy load abilities.
 
 ActiveOrm based on several components:
-1) [MetaContext, ItemContext;](ORM-Contexts)
-2) Cache;
-3) CRUD opperation services;
-4) Query transformator;
+1) [MetaContext, ItemContext](ORM-Contexts)
+2) [Cache](Cache)
+3) CRUD opperation services
+4) Query transformator
 
 ActiveORM load persistence metadata from dedicated tables in DB to memory in the system initialization stage.
 Metadata used for query transformation, field restriction validation, building an automatic query for explicit CRUD actions, 
