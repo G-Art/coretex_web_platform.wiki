@@ -7,7 +7,7 @@ The main difference is each record object (Item) can't perform CRUD operation fo
 ActiveOrm based on several components:
 1) [MetaContext, ItemContext](ORM-Contexts)
 2) [Cache](Cache)
-3) CRUD opperation services
+3) [CRUD opperation services](CRUD-opperation-services)
 4) Query transformator
 
 ActiveORM load persistence metadata from dedicated tables in DB to memory in the system initialization stage.
