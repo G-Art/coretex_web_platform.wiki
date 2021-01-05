@@ -15,4 +15,7 @@ Using this context ActiveORM perform the following operation like: _item creatio
 Each Item instance contains **ItemContext** to provide abilities lazyload attributes data, a track that data been changed and used in saving action. 
 
 
-Methatypes has specific context that restrict their modification to prevent meta data changing during runtime.
+***
+**_Be aware!!!_**
+
+Methatypes has specific context that restricts their modification to prevent metadata changing during runtime.
