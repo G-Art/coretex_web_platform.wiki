@@ -9,3 +9,11 @@ Query metadata like, what tables and what attributes used in the query, collect 
 **Simple query workflow:**
 
 ![Test](http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/wiki/G-Art/coretex_web_platform/cache_pyml.md&cache=no)
+
+ActiveORM cache has 3 predefined cache segments.
+
+Name                                    |       feature      |   description
+----------------------------------------|--------------------|--------------------------
+genericCacheSegment                     |                    | 
+productsItemTypeFeaturedCacheSegment    |                    |
+singleItemFeaturedCacheSegment          |                    |
