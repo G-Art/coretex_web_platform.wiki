@@ -16,8 +16,11 @@ Each segment specified through a segment feature (CacheSegmentFeature)
 
 ActiveORM has 3 posible implementation for CacheSegmentFeature
 
-CacheSegmentFeature specified for score calculation based on CacheContext parameters;
+CacheSegmentFeature specified for score calculation based on CacheContext parameters.
 A segment that has the highest score will be selected for cache storing 
+
+Each segment feature has scoreBasis that actually equals priority.
+Some of the segment features have score multiplier that might be applied if some condition is meet the requirement.
 
 
 Name                                    |     scoreBasis     |   description
