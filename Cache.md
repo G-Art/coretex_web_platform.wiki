@@ -12,8 +12,16 @@ Query metadata like, what tables and what attributes used in the query, collect 
 
 ActiveORM cache has 3 predefined cache segments.
 
-Name                                    |       feature      |   description
+Each segment specified through a segment feature (CacheSegmentFeature)
+
+ActiveORM has 3 posible implementation for CacheSegmentFeature
+
+CacheSegmentFeature specified for score calculation based on CacheContext parameters;
+A segment that has the highest score will be selected for cache storing 
+
+
+Name                                    |     scoreBasis     |   description
 ----------------------------------------|--------------------|--------------------------
-genericCacheSegment                     |                    | 
-productsItemTypeFeaturedCacheSegment    |                    |
-singleItemFeaturedCacheSegment          |                    |
+GenericTypeCacheSegmentFeature          |        1           | 
+ItemTypeCacheSegmentFeature             |        2           |
+SingleItemCacheSegmentFeature           |        3           |
