@@ -25,6 +25,6 @@ Some of the segment features have score multiplier that might be applied if some
 
 Name                                    |     scoreBasis     |   description
 ----------------------------------------|--------------------|--------------------------
-GenericTypeCacheSegmentFeature          |        1           | 
-ItemTypeCacheSegmentFeature             |        2           |
-SingleItemCacheSegmentFeature           |        3           |
+GenericTypeCacheSegmentFeature          |        1           | Feature for most common segment used for all queries that is not meet the requirement for other segments
+ItemTypeCacheSegmentFeature             |        2           | Feature used to dedicate segment for storing specific type. 
+SingleItemCacheSegmentFeature           |        3           | Feature that used for for a simple query were used only one type.
