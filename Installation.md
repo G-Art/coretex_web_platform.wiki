@@ -1,6 +1,6 @@
 ### Requirements: ###
 
-Java - 11+
+Java - 16+
 PostgreSQL - 10.5+
 
 ### Installation: ###
