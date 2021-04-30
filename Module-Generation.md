@@ -10,11 +10,11 @@ Each of these modules has a specific set of parameters.
 
 Regular modules using to encapsulate server logic that dedicated to using as a library.
 
-To generate regular module structure use command ```./gradlew moduleGen -Parchetype=regular_module```
+To generate regular module structure use command ```./gradlew moduleGen -Darchetype=regular_module```
 
 This command has the following parameters that can be defined bay two ways.
-1) Define like additional parameters to command example: -Pparam=parm_value
-2) Will prompt additional params after executing ```./gradlew moduleGen -Parchetype=regular_module```
+1) Define like additional parameters to command example: -Dparam=parm_value
+2) Will prompt additional params after executing ```./gradlew moduleGen -Darchetype=regular_module```
 
 ### Prams for regular module:
 
@@ -25,7 +25,7 @@ This command has the following parameters that can be defined bay two ways.
 
 Module structure will be generated automatically and all absent folders and file will be generated
 
-Full command example: ```./gradlew moduleGen -Parchetype=regular_module -PprojectPath=/modules/example -PprojectName=exampleProject -PmoduleName=exampleModule -PpackagePath=com/example/project```
+Full command example: ```./gradlew moduleGen -Darchetype=regular_module -DprojectPath=/modules/example -DprojectName=exampleProject -DmoduleName=exampleModule -DpackagePath=com/example/project```
 
 ## Web module generation
 
