@@ -43,7 +43,7 @@ _**Note**: make sure that the newly defined context path hasn't conflict with al
  * **packagePath**    => Source package path (example: _com/coretex_)
  * **webContextPath** => Context path for separate context deployment
 
-Full command example: ```./gradlew moduleGen -Parchetype=web_module -PprojectPath=/modules/example -PprojectName=exampleProject -PmoduleName=exampleModule -PpackagePath=com/example/project -PwebContextPath=example```
+Full command example: ```./gradlew moduleGen -Darchetype=web_module -DprojectPath=/modules/example -DprojectName=exampleProject -PmoduleName=exampleModule -DpackagePath=com/example/project -DwebContextPath=example```
 
 ### All available modules info
 
