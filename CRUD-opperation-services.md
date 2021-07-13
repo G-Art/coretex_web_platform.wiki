@@ -73,7 +73,7 @@ All inheritance collisions will be solved during the transformation and correspo
 
 Example:
 ```java
-String query = "SELECT * FROM \"" + ExampleItem.ITEM_TYPE + "\" AS i ";
+String query = "SELECT * FROM " + ExampleItem.ITEM_TYPE + " AS i ";
 		var result = getSearchService().<Map>search(query);
 		return result.getResult().iterator().next();
 ```
@@ -83,7 +83,7 @@ Query used named parameters that represent keys of the map if it's required.
 Example:
 ```java
 
-String query = "SELECT * FROM \"" + ExampleItem.ITEM_TYPE + "\" AS i " +
+String query = "SELECT * FROM " + ExampleItem.ITEM_TYPE + " AS i " +
 				"WHERE i." + ExampleItem.CREATE_DATE + ">= :from";
 		var result = getSearchService().<Map>search(query, Map.of("from", new Date()));
 		return result.getResult().iterator().next();
@@ -94,7 +94,7 @@ If you need some data that is not represented any item just provide specific att
 
 Example: 
 ```java
-String query = "SELECT count(i.uuid) FROM \"" + ExampleItem.ITEM_TYPE + "\" AS i " +
+String query = "SELECT count(i.uuid) FROM " + ExampleItem.ITEM_TYPE + " AS i " +
 				"WHERE i." + ExampleItem.CREATE_DATE + ">= :from";
 		var result = getSearchService().<Map>search(query, Map.of("from", new Date()));
 		return result.getResult().iterator().next();
